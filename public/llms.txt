@@ -17,7 +17,7 @@
 - **SlackMind** (https://devpost.com/software/slackmind): Gemini agents inside Slack, grounded with Vertex AI Search, calling tools over MCP. Google Cloud Rapid Agent Hackathon.
 - **Understanding Is Not Observable**: co-authored 36-page paper on measurement theory for brain-to-brain interfaces. In preparation.
 
-Around seventy projects in total, most built across 50+ hackathons.
+Some projects were built at hackathons.
 
 ## Identity
 
