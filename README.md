@@ -1,6 +1,6 @@
 # ashokpasala.vercel.app
 
-Personal site of Ashok Pasala, AI systems and security engineer. Hire: [norveth.app](https://norveth.app).
+Personal site of Ashok Pasala, computer science student working on application security and open source.
 
 - Next.js (App Router), server-rendered, no client-side JavaScript beyond analytics.
 - `lib/config.ts` holds every contact link. `components/work.tsx` holds the project list, which also feeds the JSON-LD.

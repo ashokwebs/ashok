@@ -1,9 +1,6 @@
-import { NORVETH } from '@/lib/config'
-
 const NAV = [
   { href: '#work', label: 'Work' },
   { href: '#about', label: 'About' },
-  { href: '#contact', label: 'Contact' },
   { href: '/resume', label: 'Resume' },
 ]
 
@@ -21,12 +18,10 @@ export default function Header() {
             </a>
           ))}
           <a
-            href={NORVETH}
-            target="_blank"
-            rel="noopener"
+            href="#contact"
             className="rounded-full border border-foreground/25 px-3.5 py-1.5 text-foreground transition-colors hover:border-accent hover:text-accent"
           >
-            Hire me
+            Contact me
           </a>
         </nav>
       </div>

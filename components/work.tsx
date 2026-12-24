@@ -14,16 +14,49 @@ type Item = {
 
 export const WORK: Item[] = [
   {
-    name: 'Norveth',
-    kind: 'Website audit engine, now my studio',
+    name: 'betterleaks',
+    kind: 'Open source contribution, merged',
     year: '2026',
     summary:
-      'Point it at a URL and it renders the site in real Chromium, then checks what is actually there: security headers, TLS, Core Web Vitals, and WCAG 2.1 issues via axe-core, with annotated screenshots at several viewport sizes.',
+      'betterleaks finds leaked secrets in code and git history. It skipped unstaged changes saved with git stash, so a stashed secret was missed while the scan still reported itself complete. I fixed that.',
+    details: ['Tests cover staged, unstaged and untracked changes, older stashes and a damaged stash reference.'],
+    stack: 'Go · Git internals',
+    link: { href: 'https://github.com/betterleaks/betterleaks/pull/739', label: 'Pull request #739' },
+  },
+  {
+    name: 'DuoGuard',
+    kind: 'Static security analyser',
+    year: '2026',
+    summary:
+      'Parses Python into a syntax tree and follows untrusted input to risky calls such as SQL queries, shell commands and file paths.',
+    details: ['Writes GitLab SAST reports and suggested patches.', 'Runs from the command line or as an MCP server.'],
+    stack: 'Python',
+    link: { href: 'https://github.com/ashokwebs/duoguard-agent', label: 'Source' },
+  },
+  {
+    name: 'Stellar ecosystem fixes',
+    kind: 'Open source contributions, merged',
+    year: '2026',
+    summary:
+      'Validation, access-control and test fixes across several projects built on Stellar.',
     details: [
-      'Deterministic checks first. The language model only explains findings; it never invents them.',
-      'Ships with a dashboard, a developer API, a CLI, webhooks, scheduled scans and an MCP server.',
-      'It is also where I take client work.',
+      'soroban-quest: an access-control lesson could be passed without a real authorization check.',
+      'mimir-markets: malformed event cursors and malformed stored invite keys are now rejected.',
+      'AidTraceLabs: migrations stop when two settings point at different databases.',
     ],
+    stack: 'TypeScript · JavaScript · PostgreSQL',
+    link: {
+      href: 'https://github.com/search?q=author%3Aashokwebs+is%3Apr+is%3Amerged+-user%3Aashokwebs&type=pullrequests',
+      label: 'All merged pull requests',
+    },
+  },
+  {
+    name: 'Norveth',
+    kind: 'Website audit engine',
+    year: '2026',
+    summary:
+      'Renders a site in Chromium and checks security headers, TLS, Core Web Vitals and WCAG 2.1 issues.',
+    details: ['Fixed checks produce the findings. The language model only explains them.'],
     stack: 'Python · FastAPI · Playwright · Next.js',
     link: { href: NORVETH, label: 'norveth.app' },
   },
@@ -31,37 +64,13 @@ export const WORK: Item[] = [
     name: 'unfish',
     kind: 'Programming language',
     year: '2026',
-    summary:
-      'A language, runtime and compiler in zero-dependency ANSI C99, with five execution backends that must produce byte-identical output.',
+    summary: 'A language, runtime and compiler in zero-dependency C99, with five execution backends.',
     details: [
-      'Backends: tree-walking interpreter, 36-opcode stack VM, 256-register VM with computed goto, ahead-of-time compiler to C, and WebAssembly.',
-      'A differential test suite runs every program on every backend and fails on any difference.',
-      'The AOT backend runs about 25–60× faster than the interpreter in our benchmarks. Fibers, channels and a garbage collector.',
+      'Backends: tree-walking interpreter, stack VM, register VM, ahead-of-time compiler to C, and WebAssembly.',
+      'A differential test suite runs programs across backends and fails if their output differs.',
     ],
     stack: 'C99 · WebAssembly',
-    note: 'Source private for now. Walkthrough on request.',
-  },
-  {
-    name: 'yaltan',
-    kind: 'Discovery and crawl engine',
-    year: '2026',
-    summary:
-      'Crawls 38 sources for AI tools and MCP servers, normalises them into one schema, and only re-fetches what changed.',
-    details: [
-      'Version hashing for change detection, incremental back-off per source, queue-based workers.',
-    ],
-    stack: 'TypeScript · Postgres · BullMQ',
-    note: 'Source private.',
-  },
-  {
-    name: 'SlackMind',
-    kind: 'Google Cloud Rapid Agent Hackathon',
-    year: '',
-    summary:
-      'A team of Gemini agents that works inside Slack, grounded in company documents through Vertex AI Search and calling tools over MCP.',
-    details: ['Shared context between agents, so a hand-off does not lose the thread.'],
-    stack: 'Python · Gemini · Vertex AI · Slack Bolt',
-    link: { href: 'https://devpost.com/software/slackmind', label: 'Devpost' },
+    link: { href: 'https://github.com/ashokwebs/unfish', label: 'Source' },
   },
   {
     name: 'Understanding Is Not Observable',
@@ -79,9 +88,7 @@ export default function Work() {
     <section id="work" className="mx-auto max-w-5xl scroll-mt-16 px-4 py-16 sm:px-6 sm:py-24">
       <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-baseline">
         <h2 className="font-serif text-4xl tracking-tight sm:text-5xl">Selected work</h2>
-        <p className="max-w-sm text-sm text-faint">
-          Six of my projects. Some of my work is private; I&rsquo;ll walk you through it on a call.
-        </p>
+        <p className="max-w-sm text-sm text-faint">Merged fixes first, then things I built.</p>
       </div>
 
       <ol className="mt-12 space-y-16 sm:mt-16 sm:space-y-20">

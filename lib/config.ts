@@ -1,11 +1,10 @@
 // Single source of truth for how people reach Ashok. Change a value here and every link follows.
 export const SITE = 'https://ashokpasala.vercel.app'
 export const NORVETH = 'https://norveth.app'
+export const GITHUB = 'https://github.com/ashokwebs'
 
 export const CONTACT = {
   email: 'hello@norveth.app',
-  // Hiring goes through Norveth: scope, prices and booking live there, not on this site.
-  studio: NORVETH,
 } as const
 
 export const PROFILES = [

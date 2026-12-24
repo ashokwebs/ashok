@@ -1,12 +1,11 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowLeft, Download } from 'lucide-react'
-import { NORVETH } from '@/lib/config'
 
 export const metadata: Metadata = {
   title: 'Resume',
   description:
-    'Resume of Ashok Pasala — founder of Norveth, AI systems and security engineer.',
+    'Resume of Ashok Pasala, computer science student working on application security and open source.',
   // Without this the root layout's `alternates.canonical: '/'` is inherited and
   // this page declares itself a duplicate of the homepage, which keeps it out
   // of the index entirely.
@@ -16,7 +15,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'Resume | Ashok Pasala',
     description:
-      'Resume of Ashok Pasala — founder of Norveth, AI systems and security engineer.',
+      'Resume of Ashok Pasala, computer science student working on application security and open source.',
     url: 'https://ashokpasala.vercel.app/resume',
     type: 'profile',
   },
@@ -27,7 +26,7 @@ const resumeJsonLd = {
   '@type': 'WebPage',
   '@id': 'https://ashokpasala.vercel.app/resume#webpage',
   url: 'https://ashokpasala.vercel.app/resume',
-  name: 'Resume — Ashok Pasala',
+  name: 'Resume: Ashok Pasala',
   // Bind this page to the Person entity declared in the root layout so search
   // and generative engines treat the two as one identity rather than two.
   about: { '@id': 'https://ashokpasala.vercel.app/#person' },
@@ -44,6 +43,72 @@ const resumeJsonLd = {
     ],
   },
 }
+
+const GH = 'https://github.com/'
+type Item = { name?: string; href?: string; text: string }
+const SECTIONS: { title: string; items: Item[] }[] = [
+  {
+    title: 'Summary',
+    items: [
+      {
+        text: 'Computer science student at VIT-AP University, class of 2028. I build security tools in Python and send security, validation and access-control fixes to open source projects. Looking for internships, part-time work and freelance projects.',
+      },
+    ],
+  },
+  {
+    title: 'Open source',
+    items: [
+      {
+        name: 'betterleaks #739 (Go)',
+        href: GH + 'betterleaks/betterleaks/pull/739',
+        text: 'Fixed a secret scanner that skipped unstaged changes saved in a git stash.',
+      },
+      {
+        name: 'soroban-quest #462',
+        href: GH + 'JafetCHVDev/soroban-quest/pull/462',
+        text: 'Fixed a security lesson that could be passed without a real authorization check.',
+      },
+      {
+        name: 'mimir-markets #1313',
+        href: GH + 'mimir-stellar/mimir-markets/pull/1313',
+        text: 'Added validation that rejects malformed event cursors. A second fix, #1284, validates stored private invite keys.',
+      },
+      {
+        name: 'AidTraceLabs #477',
+        href: GH + 'AidTraceHQ/AidTraceLabs/pull/477',
+        text: 'Wrote end-to-end tests for payment import against a real PostgreSQL database, and fixed a bug they exposed.',
+      },
+    ],
+  },
+  {
+    title: 'Projects',
+    items: [
+      {
+        name: 'DuoGuard (Python)',
+        href: GH + 'ashokwebs/duoguard-agent',
+        text: 'Static analyser that follows untrusted input to SQL queries, shell commands and file paths. Writes GitLab SAST reports and suggested patches.',
+      },
+      {
+        name: 'unfish (C99, WebAssembly)',
+        href: GH + 'ashokwebs/unfish',
+        text: 'Programming language with five backends and a differential test suite that fails if their output differs.',
+      },
+      {
+        name: 'LocalLens (Python, FastAPI, MCP)',
+        href: GH + 'ashokwebs/locallens',
+        text: 'Agent that compares a shop with nearby competitors on Google Maps and cites the data behind each suggested fix.',
+      },
+    ],
+  },
+  {
+    title: 'Skills',
+    items: [
+      { name: 'Security', text: 'Static analysis, taint tracking, input validation, security headers, TLS, secret detection, SSRF prevention' },
+      { name: 'Languages and tools', text: 'Python, TypeScript, JavaScript, C, SQL, FastAPI, Next.js, PostgreSQL, Docker, Linux, Git' },
+    ],
+  },
+  { title: 'Education', items: [{ name: 'VIT-AP University', text: 'B.Tech, Computer Science and Engineering. Expected graduation: 2028.' }] },
+]
 
 export default function ResumePage() {
   return (
@@ -84,7 +149,7 @@ export default function ResumePage() {
               Ashok Pasala
             </h1>
             <p className="text-sm font-semibold text-neutral-700">
-              Founder (Norveth) • AI Systems &amp; Security Engineer
+              Security and Python Developer (Student)
             </p>
           </div>
 
@@ -116,150 +181,29 @@ export default function ResumePage() {
           </div>
         </header>
 
-        {/* Summary */}
-        <section className="mb-6 space-y-2">
-          <h2 className="text-xs font-mono font-extrabold uppercase tracking-widest text-[#0f172a] border-b border-neutral-300 pb-1">
-            Summary
-          </h2>
-          <p className="text-xs sm:text-sm text-neutral-700 leading-relaxed">
-            <strong>Founder, AI Systems Architect, and Deep Tech Engineer</strong> engineering autonomous multi-agent orchestration frameworks, MCP discovery search engines, and high-concurrency distributed backends. Founder of <strong>Norveth</strong> (<a href={NORVETH} target="_blank" rel="noopener noreferrer" className="underline font-medium">norveth.app</a>; web, apps, AI systems and security reviews). Regular hackathon builder (Google Cloud Rapid Agent, Bank of India &amp; IIT Hyderabad, SanDisk, Qwen Global). Computer Science &amp; Distributed Systems at <strong>VIT-AP University</strong> (2024–2028).
-          </p>
-        </section>
-
-        {/* Venture Leadership & Systems Engineering */}
-        <section className="mb-6 space-y-4">
-          <h2 className="text-xs font-mono font-extrabold uppercase tracking-widest text-[#0f172a] border-b border-neutral-300 pb-1">
-            Brands &amp; Systems Engineering
-          </h2>
-
-          <div className="space-y-1.5">
-            <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-              <div>
-                <span className="text-sm font-bold text-[#0f172a]">Norveth</span>
-                <span className="text-xs font-semibold text-neutral-600"> — Founder &amp; Systems Architect (<a href={NORVETH} target="_blank" rel="noopener noreferrer" className="underline font-medium">norveth.app</a>)</span>
+        {SECTIONS.map((sec) => (
+          <section key={sec.title} className="mb-6 space-y-3">
+            <h2 className="border-b border-neutral-300 pb-1 font-mono text-xs font-bold uppercase tracking-widest">
+              {sec.title}
+            </h2>
+            {sec.items.map((it) => (
+              <div key={it.text} className="text-sm leading-relaxed text-neutral-700">
+                {it.name && (
+                  <h3 className="font-bold text-[#0f172a]">
+                    {it.href ? (
+                      <a href={it.href} target="_blank" rel="noopener noreferrer" className="underline">
+                        {it.name}
+                      </a>
+                    ) : (
+                      it.name
+                    )}
+                  </h3>
+                )}
+                <p>{it.text}</p>
               </div>
-              <span className="text-xs font-mono text-neutral-500">2024 – PRESENT | ENGINEERING INTELLIGENCE</span>
-            </div>
-            <ul className="list-disc pl-5 text-xs text-neutral-700 space-y-1 leading-relaxed">
-              <li>Architected full-lifecycle website engineering intelligence platform utilizing <strong>Playwright dynamic headless crawling</strong> with exponential backoff &amp; LLM failover, <strong>Model Context Protocol (MCP)</strong> tooling, and automated OWASP Top 10 security/performance diagnostics.</li>
-              <li>Engineered Engineering Knowledge Graph reasoning layer mapping findings into interactive architecture diagrams and deterministic code fixes.</li>
-            </ul>
-          </div>
-
-          <div className="space-y-1.5">
-            <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-              <div>
-                <span className="text-sm font-bold text-[#0f172a]">Yaltan</span>
-                <span className="text-xs font-semibold text-neutral-600"> — Personal Project</span>
-              </div>
-              <span className="text-xs font-mono text-neutral-500">2024 – PRESENT | AI CAPABILITY SEARCH</span>
-            </div>
-            <ul className="list-disc pl-5 text-xs text-neutral-700 space-y-1 leading-relaxed">
-              <li>Engineered autonomous discovery and indexing engine for Model Context Protocol (MCP) servers, reusable AI skills, and plugins using the Yaltan scraping pipeline.</li>
-              <li>Designed Canonical Capability Schema and automated tool verification engine with SSRF/prompt-injection safety metadata scoring.</li>
-            </ul>
-          </div>
-
-        </section>
-
-        {/* Flagship Architectures & Hackathon Systems */}
-        <section className="mb-6 space-y-3.5">
-          <h2 className="text-xs font-mono font-extrabold uppercase tracking-widest text-[#0f172a] border-b border-neutral-300 pb-1">
-            Flagship Architectures &amp; Hackathon Systems
-          </h2>
-
-          <div className="space-y-1">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2">
-                <span className="text-xs font-bold text-[#0f172a]">SlackMind Agent Command Center</span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-neutral-100 text-neutral-800 font-medium">Google Cloud Rapid Agent</span>
-              </div>
-              <span className="text-xs font-mono text-neutral-500">Gemini, Vertex AI Data Store, MCP, Slack Bolt, Python</span>
-            </div>
-            <p className="text-xs text-neutral-700 leading-relaxed">
-              Autonomous AI agent orchestration kernel coordinating intelligent agent swarms directly inside Slack with Gemini models, Vertex AI Search Data Store, and MCP tool routing.
-            </p>
-          </div>
-
-          <div className="space-y-1">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2">
-                <span className="text-xs font-bold text-[#0f172a]">The Vector / Vector AI Command Center</span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-neutral-100 text-neutral-800 font-medium">Autonomous C-Suite</span>
-              </div>
-              <span className="text-xs font-mono text-neutral-500">Multi-Agent Swarms, Python, LangChain, FastAPI, Next.js</span>
-            </div>
-            <p className="text-xs text-neutral-700 leading-relaxed">
-              Autonomous multi-agent executive council (CEO, CTO, CMO) that transforms startup concepts into complete business plans, distributed tech architectures, and financial models with cross-agent consensus in seconds.
-            </p>
-          </div>
-
-          <div className="space-y-1">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2">
-                <span className="text-xs font-bold text-[#0f172a]">Mule Account Detection System</span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-neutral-100 text-neutral-800 font-medium">Bank of India &amp; IIT Hyderabad</span>
-              </div>
-              <span className="text-xs font-mono text-neutral-500">Graph ML, Anomaly Detection, Python, FastAPI, FinTech</span>
-            </div>
-            <p className="text-xs text-neutral-700 leading-relaxed">
-              High-frequency financial crime and suspicious transaction detection system identifying illicit mule account networks in real-time.
-            </p>
-          </div>
-
-          <div className="space-y-1">
-            <div className="flex items-center justify-between">
-              <div className="flex items-center gap-2">
-                <span className="text-xs font-bold text-[#0f172a]">IWCIS Storage Architecture &amp; Qwen Chaos</span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-neutral-100 text-neutral-800 font-medium">SanDisk &amp; Qwen Global</span>
-              </div>
-              <span className="text-xs font-mono text-neutral-500">exFAT Internals, Container Architecture, Qwen LLM, Vector Memory</span>
-            </div>
-            <p className="text-xs text-neutral-700 leading-relaxed">
-              Containerized exFAT file-system storage optimization (SanDisk) paired with a self-persistent neural MemoryAgent with cross-session state recall (Qwen Global).
-            </p>
-          </div>
-        </section>
-
-        {/* Technical Arsenal */}
-        <section className="mb-6 space-y-2">
-          <h2 className="text-xs font-mono font-extrabold uppercase tracking-widest text-[#0f172a] border-b border-neutral-300 pb-1">
-            Technical Arsenal &amp; Domain Mastery
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-4 gap-2 text-xs">
-            <div className="font-mono font-bold text-[#0f172a] uppercase text-[11px]">Autonomous AI &amp; Quant:</div>
-            <div className="sm:col-span-3 text-neutral-700">Multi-Agent Swarms, Model Context Protocol (MCP), LightGBM, Quantitative Volatility, LangChain, RAG Pipelines, Vector DBs (ChromaDB, Pinecone).</div>
-
-            <div className="font-mono font-bold text-[#0f172a] uppercase text-[11px]">Languages:</div>
-            <div className="sm:col-span-3 text-neutral-700">Python, TypeScript, JavaScript, Go, Rust, Java, C/C++, SQL, Bash/Shell, Solidity.</div>
-
-            <div className="font-mono font-bold text-[#0f172a] uppercase text-[11px]">Backend &amp; Infra:</div>
-            <div className="sm:col-span-3 text-neutral-700">FastAPI, Node.js, Express, Next.js 16 (App Router), React 19, PostgreSQL, Redis Streams, Docker, Kubernetes, Playwright, Cloudflare Tunnels.</div>
-
-            <div className="font-mono font-bold text-[#0f172a] uppercase text-[11px]">Security &amp; Web3:</div>
-            <div className="sm:col-span-3 text-neutral-700">OWASP Top 10 Hardening, SSRF Protection, Zero-Trust Architecture, Cryptographic Protocols, Graph Anomaly Detection.</div>
-          </div>
-        </section>
-
-        {/* Education & Hackathons */}
-        <section className="space-y-2">
-          <h2 className="text-xs font-mono font-extrabold uppercase tracking-widest text-[#0f172a] border-b border-neutral-300 pb-1">
-            Education &amp; Hackathons
-          </h2>
-          <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
-            <div>
-              <span className="text-sm font-bold text-[#0f172a]">VIT-AP University</span>
-              <span className="text-xs font-semibold text-neutral-600"> — B.Tech in Computer Science &amp; Engineering</span>
-            </div>
-            <span className="text-xs font-mono text-neutral-500">2024 – 2028 | ANDHRA PRADESH, INDIA</span>
-          </div>
-          <div className="text-xs text-neutral-600">
-            <strong>Core Focus:</strong> Distributed Systems, Operating Systems Internals, Advanced Algorithms, Computer Networks, Database Architecture, Machine Learning.
-          </div>
-          <div className="text-xs text-neutral-600">
-            <strong>Hackathons &amp; Challenges:</strong> Google Cloud Rapid Agent, Bank of India &amp; IIT Hyderabad, SanDisk Storage, Qwen Global, Slack AI, Google Devpost/XPRIZE.
-          </div>
-        </section>
+            ))}
+          </section>
+        ))}
       </div>
     </main>
     </>

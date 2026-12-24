@@ -1,28 +1,24 @@
 # Ashok Pasala
 
-> Ashok Pasala is an AI systems and security engineer from Andhra Pradesh, India. He builds AI systems, breaks them, and explains exactly why they broke. Hire him through Norveth: https://norveth.app (scope, prices, booking) or hello@norveth.app.
+> Computer science student at VIT-AP University, India (class of 2028). Builds security tools and fixes bugs in open source projects. Open to security and software internships, part-time work and freelance projects: hello@norveth.app.
 
-## Hire
+## Merged open source work
 
-- Where: [Norveth](https://norveth.app)
-- Email: hello@norveth.app
-- Services: websites and web apps; AI systems and automation; security reviews and red-teaming of AI systems
-- Terms: fixed quote and written scope before work starts; remote, clients anywhere
+- betterleaks #739: the secret scanner now reads unstaged changes in git stashes (Go). https://github.com/betterleaks/betterleaks/pull/739
+- soroban-quest #462: an access-control lesson now requires a real authorization check
+- mimir-markets #1313 and #1284: validation of event cursors and stored private invite keys
+- AidTraceLabs #447 and #477: migration target checks and payment import tests
 
-## Selected work
+## Projects
 
-- **Norveth** (https://norveth.app): website audit engine. Renders pages in real Chromium and checks security headers, TLS, Core Web Vitals and WCAG 2.1 (axe-core). Deterministic checks first; the model only explains findings. API, CLI, webhooks, scheduled scans, MCP server. Also his studio for client work.
-- **unfish**: programming language, runtime and compiler in zero-dependency ANSI C99. Five backends (tree-walking interpreter, 36-opcode stack VM, 256-register computed-goto VM, ahead-of-time compiler to C, WebAssembly) kept byte-identical by a differential test suite. AOT is 30-400x faster than the interpreter. Source private.
-- **yaltan**: discovery and crawl engine with 38 source connectors, version-hash change detection and queue-based workers (TypeScript, Postgres, BullMQ). Source private.
-- **SlackMind** (https://devpost.com/software/slackmind): Gemini agents inside Slack, grounded with Vertex AI Search, calling tools over MCP. Google Cloud Rapid Agent Hackathon.
-- **Understanding Is Not Observable**: co-authored 36-page paper on measurement theory for brain-to-brain interfaces. In preparation.
-
-Some projects were built at hackathons.
+- DuoGuard: static security analyser for Python. https://github.com/ashokwebs/duoguard-agent
+- unfish: programming language in C99 with five backends and a differential test suite. https://github.com/ashokwebs/unfish
+- Norveth: website audit engine. https://norveth.app
+- Understanding Is Not Observable: co-authored paper draft on measurement theory for brain-to-brain interfaces
 
 ## Identity
 
 - Name: Ashok Pasala (also Ashok Raj Pasala)
-- Education: B.Tech Computer Science, VIT-AP University (class of 2028)
 - Site: https://ashokpasala.vercel.app
 - Resume: https://ashokpasala.vercel.app/resume
 - GitHub: https://github.com/ashokwebs

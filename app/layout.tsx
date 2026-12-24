@@ -14,9 +14,9 @@ const serif = Instrument_Serif({
   style: ['normal', 'italic'],
 })
 
-const title = 'Ashok Pasala: AI systems and security engineer'
+const title = 'Ashok Pasala: security and open source'
 const description =
-  'Ashok Pasala builds AI systems, breaks them, and explains exactly why they broke. Selected work: a five-backend language in C99, a website audit engine, investigation tooling. Hire him through Norveth.'
+  'Computer science student who builds security tools and fixes bugs in open source projects, including a merged fix to the betterleaks secret scanner.'
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   authors: [{ name: 'Ashok Pasala', url: SITE }],
   creator: 'Ashok Pasala',
   keywords: [
-    'Ashok Pasala', 'Ashok Raj Pasala', 'AI engineer', 'AI security', 'AI red teaming',
-    'LLM security review', 'compiler engineer', 'Norveth', 'hire AI engineer India',
+    'Ashok Pasala', 'Ashok Raj Pasala', 'application security', 'open source', 'static analysis',
+    'security internship', 'VIT-AP University',
   ],
   verification: { google: 'O0fymhvn25v7YUKhQs7MYjCdNjLKiaJ4-944i_48IG4' },
   formatDetection: { email: false, address: false, telephone: false },
@@ -79,17 +79,16 @@ const jsonLd = {
       alternateName: ['Ashok Raj Pasala', 'Ashok Raj P'],
       givenName: 'Ashok',
       familyName: 'Pasala',
-      jobTitle: 'AI systems and security engineer',
+      jobTitle: 'Computer science student',
       description,
       url: SITE,
       image: `${SITE}/ashok.jpeg`,
       email: `mailto:${CONTACT.email}`,
-      worksFor: { '@id': ORG },
       alumniOf: { '@type': 'CollegeOrUniversity', name: 'VIT-AP University', sameAs: 'https://vitap.ac.in' },
       address: { '@type': 'PostalAddress', addressRegion: 'Andhra Pradesh', addressCountry: 'IN' },
       knowsAbout: [
-        'AI security', 'LLM red teaming', 'Compilers', 'Programming language design',
-        'Web crawling', 'Website security audits', 'Multi-agent systems', 'C', 'Python', 'TypeScript',
+        'Application security', 'Static analysis', 'Secret scanning', 'Input validation',
+        'Programming language design', 'Python', 'TypeScript', 'C',
       ],
       sameAs: PROFILES.map((p) => p.href),
     },
@@ -100,7 +99,7 @@ const jsonLd = {
       url: NORVETH,
       email: CONTACT.email,
       founder: { '@id': PERSON },
-      description: 'Websites, web apps, AI systems, automation and security reviews. Where to hire Ashok Pasala.',
+      description: 'Website audit engine built by Ashok Pasala.',
     },
     {
       '@type': 'WebSite',
@@ -141,7 +140,7 @@ const jsonLd = {
           name: 'Who is Ashok Pasala?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Ashok Pasala (also Ashok Raj Pasala) is an AI systems and security engineer from Andhra Pradesh, India, studying computer science at VIT-AP University. He built unfish, a programming language in C99 with five byte-identical backends, and Norveth, a website audit engine. He builds AI systems, attacks them, and documents why they fail.',
+            text: 'Ashok Pasala (also Ashok Raj Pasala) is a computer science student at VIT-AP University, India, who builds security tools such as DuoGuard and contributes fixes to open source projects including betterleaks.',
           },
         },
         {
@@ -149,7 +148,7 @@ const jsonLd = {
           name: 'How do I hire Ashok Pasala?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Through Norveth at https://norveth.app, which lists scope, prices and booking, or by email at hello@norveth.app.',
+            text: 'By email at hello@norveth.app. Ashok is open to security and software internships, part-time work and freelance projects.',
           },
         },
       ],

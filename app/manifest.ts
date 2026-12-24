@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: 'Ashok Pasala',
     short_name: 'Ashok Pasala',
-    description: 'Ashok Pasala builds AI systems, breaks them, and explains why they broke. Hire him through Norveth.',
+    description: 'Computer science student who builds security tools and fixes bugs in open source projects, including a merged fix to the betterleaks secret scanner.',
     start_url: '/',
     display: 'standalone',
     background_color: '#0c0c0b',
