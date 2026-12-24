@@ -6,7 +6,7 @@ import { NORVETH } from '@/lib/config'
 export const metadata: Metadata = {
   title: 'Resume',
   description:
-    'Resume of Ashok Pasala — founder of Norveth, AI systems and security engineer. 50+ Hackathons, 40+ Shipped Architectures.',
+    'Resume of Ashok Pasala — founder of Norveth, AI systems and security engineer.',
   // Without this the root layout's `alternates.canonical: '/'` is inherited and
   // this page declares itself a duplicate of the homepage, which keeps it out
   // of the index entirely.
@@ -122,7 +122,7 @@ export default function ResumePage() {
             Summary
           </h2>
           <p className="text-xs sm:text-sm text-neutral-700 leading-relaxed">
-            <strong>Founder, AI Systems Architect, and Deep Tech Engineer</strong> engineering autonomous multi-agent orchestration frameworks, MCP discovery search engines, and high-concurrency distributed backends. Founder of <strong>Norveth</strong> (<a href={NORVETH} target="_blank" rel="noopener noreferrer" className="underline font-medium">norveth.app</a>; web, apps, AI systems and security reviews). Builder of <strong>40+ shipped software systems across 50+ global hackathons</strong> (Google Cloud Rapid Agent, Bank of India &amp; IIT Hyderabad, SanDisk, Qwen Global). Computer Science &amp; Distributed Systems at <strong>VIT-AP University</strong> (2024–2028).
+            <strong>Founder, AI Systems Architect, and Deep Tech Engineer</strong> engineering autonomous multi-agent orchestration frameworks, MCP discovery search engines, and high-concurrency distributed backends. Founder of <strong>Norveth</strong> (<a href={NORVETH} target="_blank" rel="noopener noreferrer" className="underline font-medium">norveth.app</a>; web, apps, AI systems and security reviews). Regular hackathon builder (Google Cloud Rapid Agent, Bank of India &amp; IIT Hyderabad, SanDisk, Qwen Global). Computer Science &amp; Distributed Systems at <strong>VIT-AP University</strong> (2024–2028).
           </p>
         </section>
 
@@ -162,10 +162,10 @@ export default function ResumePage() {
 
         </section>
 
-        {/* Flagship Architectures & Hackathon Systems (50+ Hackathons) */}
+        {/* Flagship Architectures & Hackathon Systems */}
         <section className="mb-6 space-y-3.5">
           <h2 className="text-xs font-mono font-extrabold uppercase tracking-widest text-[#0f172a] border-b border-neutral-300 pb-1">
-            Flagship Architectures &amp; Hackathon Systems (50+ Hackathons)
+            Flagship Architectures &amp; Hackathon Systems
           </h2>
 
           <div className="space-y-1">
@@ -241,10 +241,10 @@ export default function ResumePage() {
           </div>
         </section>
 
-        {/* Education & 50+ Hackathons */}
+        {/* Education & Hackathons */}
         <section className="space-y-2">
           <h2 className="text-xs font-mono font-extrabold uppercase tracking-widest text-[#0f172a] border-b border-neutral-300 pb-1">
-            Education &amp; 50+ Hackathons Track Record
+            Education &amp; Hackathons
           </h2>
           <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
             <div>
@@ -257,7 +257,7 @@ export default function ResumePage() {
             <strong>Core Focus:</strong> Distributed Systems, Operating Systems Internals, Advanced Algorithms, Computer Networks, Database Architecture, Machine Learning.
           </div>
           <div className="text-xs text-neutral-600">
-            <strong>50+ Global Hackathons &amp; Challenges:</strong> Google Cloud Rapid Agent, Bank of India &amp; IIT Hyderabad, SanDisk Storage, Qwen Global, Slack AI, Google Devpost/XPRIZE.
+            <strong>Hackathons &amp; Challenges:</strong> Google Cloud Rapid Agent, Bank of India &amp; IIT Hyderabad, SanDisk Storage, Qwen Global, Slack AI, Google Devpost/XPRIZE.
           </div>
         </section>
       </div>

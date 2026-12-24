@@ -202,7 +202,7 @@ html_content = """<!DOCTYPE html>
   <section class="section">
     <div class="section-title">Executive Summary</div>
     <p class="summary-text">
-      <strong>Founder, AI Systems Architect, and Deep Tech Engineer</strong> engineering autonomous multi-agent orchestration frameworks, quantitative ML trading systems, MCP discovery search engines, and high-concurrency distributed backends. Founder of <strong>Norveth</strong> (<a href="https://norveth.app">norveth.app</a>; web, apps, AI systems and security reviews). Personal projects include <strong>OSPRED</strong> and <strong>QROS</strong>. Builder of <strong>40+ shipped software systems across 50+ global hackathons</strong> (Google Cloud Rapid Agent, Bank of India & IIT Hyderabad, SanDisk, Qwen Global). Computer Science & Distributed Systems at <strong>VIT-AP University</strong> (2024–2028).
+      <strong>Founder, AI Systems Architect, and Deep Tech Engineer</strong> engineering autonomous multi-agent orchestration frameworks, quantitative ML trading systems, MCP discovery search engines, and high-concurrency distributed backends. Founder of <strong>Norveth</strong> (<a href="https://norveth.app">norveth.app</a>; web, apps, AI systems and security reviews). Personal projects include <strong>OSPRED</strong> and <strong>QROS</strong>. Regular hackathon builder (Google Cloud Rapid Agent, Bank of India & IIT Hyderabad, SanDisk, Qwen Global). Computer Science & Distributed Systems at <strong>VIT-AP University</strong> (2024–2028).
     </p>
   </section>
 
@@ -255,7 +255,7 @@ html_content = """<!DOCTYPE html>
 
   <!-- Selected Flagship Systems & Architectures -->
   <section class="section">
-    <div class="section-title">Flagship Architectures &amp; Hackathon Systems (50+ Hackathons)</div>
+    <div class="section-title">Flagship Architectures &amp; Hackathon Systems</div>
 
     <div class="item">
       <div class="item-header">
@@ -330,7 +330,7 @@ html_content = """<!DOCTYPE html>
 
   <!-- Education & Hackathons -->
   <section class="section">
-    <div class="section-title">Education &amp; 50+ Hackathons Track Record</div>
+    <div class="section-title">Education &amp; Hackathons</div>
     <div class="edu-row">
       <div>
         <span class="item-title">VIT-AP University</span>
@@ -342,7 +342,7 @@ html_content = """<!DOCTYPE html>
       <strong>Core Focus:</strong> Distributed Systems, Operating Systems Internals, Advanced Algorithms, Computer Networks, Database Architecture, Machine Learning.
     </div>
     <div style="font-size: 7.6pt; color: #475569; margin-top: 1px;">
-      <strong>50+ Global Hackathons &amp; Challenges:</strong> Google Cloud Rapid Agent, Bank of India &amp; IIT Hyderabad, SanDisk Storage, Qwen Global, Slack AI, Google Devpost/XPRIZE.
+      <strong>Hackathons &amp; Challenges:</strong> Google Cloud Rapid Agent, Bank of India &amp; IIT Hyderabad, SanDisk Storage, Qwen Global, Slack AI, Google Devpost/XPRIZE.
     </div>
   </section>
 

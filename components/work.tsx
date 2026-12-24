@@ -80,7 +80,7 @@ export default function Work() {
       <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-baseline">
         <h2 className="font-serif text-4xl tracking-tight sm:text-5xl">Selected work</h2>
         <p className="max-w-sm text-sm text-faint">
-          Six of roughly seventy projects. Most of my best work is private; I&rsquo;ll walk you through it on a call.
+          Six of my projects. Some of my work is private; I&rsquo;ll walk you through it on a call.
         </p>
       </div>
 

@@ -25,7 +25,7 @@ export default function About() {
           <div className="mt-6 space-y-5 text-lg leading-relaxed text-muted">
             <p>
               I study computer science at VIT-AP University in Andhra Pradesh (class of 2028). I learn by building the
-              thing: around seventy projects so far, most of them across 50+ hackathons, from a C compiler backend to
+              thing, often at hackathons: from a C compiler backend to
               agent systems to graph analysis for an investigation tool.
             </p>
             <p>
