@@ -4,7 +4,7 @@
 
 ## Merged open source work
 
-- betterleaks #739: the secret scanner now reads unstaged changes in git stashes (Go). https://github.com/betterleaks/betterleaks/pull/739
+- betterleaks #739: the secret scanner now reads unstaged changes in git stashes (Go). https://github.com/betterleaks/betterleaks/pull/739 (write-up: https://ashokpasala.vercel.app/writing/betterleaks-git-stash)
 - soroban-quest #462: an access-control lesson now requires a real authorization check
 - mimir-markets #1313 and #1284: validation of event cursors and stored private invite keys
 - AidTraceLabs #447 and #477: migration target checks and payment import tests

@@ -1,6 +1,7 @@
 const NAV = [
-  { href: '#work', label: 'Work' },
-  { href: '#about', label: 'About' },
+  { href: '/#work', label: 'Work' },
+  { href: '/#about', label: 'About' },
+  { href: '/writing/betterleaks-git-stash', label: 'Writing' },
   { href: '/resume', label: 'Resume' },
 ]
 

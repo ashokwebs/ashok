@@ -9,6 +9,7 @@ type Item = {
   details: string[]
   stack: string
   link?: { href: string; label: string }
+  article?: string
   note?: string
 }
 
@@ -22,6 +23,7 @@ export const WORK: Item[] = [
     details: ['Tests cover staged, unstaged and untracked changes, older stashes and a damaged stash reference.'],
     stack: 'Go · Git internals',
     link: { href: 'https://github.com/betterleaks/betterleaks/pull/739', label: 'Pull request #739' },
+    article: '/writing/betterleaks-git-stash',
   },
   {
     name: 'DuoGuard',
@@ -116,6 +118,11 @@ export default function Work() {
                 {item.link && (
                   <a href={item.link.href} target="_blank" rel="noopener" className="link inline-flex items-center gap-1 text-foreground">
                     {item.link.label} <ArrowUpRight size={12} aria-hidden />
+                  </a>
+                )}
+                {item.article && (
+                  <a href={item.article} className="link text-foreground">
+                    Write-up
                   </a>
                 )}
                 {item.note && <span>{item.note}</span>}

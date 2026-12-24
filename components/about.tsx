@@ -31,7 +31,6 @@ export default function About() {
               nothing does. DuoGuard, my static analyser, follows that path through Python code. My open source fixes
               cover secret scanning, access control and input validation.
             </p>
-            <p>I&rsquo;m early in this field, and I would rather show a merged fix than claim a title.</p>
           </div>
 
           <h3 className="mt-12 font-mono text-xs uppercase tracking-[0.18em] text-faint">How I work</h3>

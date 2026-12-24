@@ -18,5 +18,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 0.8,
     },
+    {
+      url: `${BASE}/writing/betterleaks-git-stash`,
+      lastModified: new Date('2026-12-25'),
+      changeFrequency: 'yearly',
+      priority: 0.7,
+    },
   ]
 }

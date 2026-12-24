@@ -29,8 +29,8 @@ export default function Hero() {
         >
           See my code on GitHub <ArrowUpRight size={16} aria-hidden />
         </a>
-        <a href="#work" className="link px-1 text-center text-muted sm:text-left">
-          See the work
+        <a href="/writing/betterleaks-git-stash" className="link px-1 text-center text-muted sm:text-left">
+          Read how I fixed a secret scanner
         </a>
         <a href={`mailto:${CONTACT.email}`} className="link px-1 text-center font-mono text-sm text-faint sm:text-left">
           {CONTACT.email}
